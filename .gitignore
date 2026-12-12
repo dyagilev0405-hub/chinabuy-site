@@ -1,0 +1,11 @@
+.osp/
+_Backup/
+*.bak
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
