@@ -6,7 +6,6 @@
 @media(max-width:720px){.header{height:auto;position:relative}.header-inner{min-height:70px;flex-wrap:wrap;padding:12px 17px;gap:13px}.logo{font-size:20px}.search{order:5;flex-basis:100%;max-width:none}.main-nav{display:none;order:6;width:100%;padding:8px 0}.main-nav.open{display:flex;justify-content:space-between}.header-actions{margin-left:auto;gap:12px}.profile-link span,.cart-button span{display:none}.menu-toggle{display:block}.hero-wrap{margin-top:15px;padding:0 14px}.hero{height:340px}.slide{padding:35px 30px;align-items:flex-start}.hero-copy{max-width:100%}.hero h1{font-size:30px}.hero p{font-size:12px;max-width:270px}.hero-art{position:absolute;right:-75px;bottom:-75px;opacity:.36;transform:scale(.8)}.hero-arrow{top:auto;bottom:13px;transform:none}.hero-arrow.prev{left:auto;right:58px}.hero-arrow.next{right:15px}.hero-dots{left:30px;bottom:26px;transform:none}.section{margin-top:39px;padding:0 15px}.section-heading h2{font-size:21px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.product-image-wrap{height:160px}.product-info{padding:10px}.product-info h3{font-size:11px;height:35px}.price-row strong{font-size:16px}.add-btn{width:33px;height:33px}.category-chip{min-width:128px;padding:11px}.mini-grid{grid-template-columns:repeat(2,1fr)}.mini-product{padding:7px}.mini-product img{width:52px;height:52px}.recommend-strip{grid-template-columns:repeat(2,1fr);gap:15px}.recommend-item img{width:58px;height:58px}.benefits{margin:38px 15px;padding:18px;grid-template-columns:1fr;gap:18px}.footer{padding:30px 20px;grid-template-columns:1fr 1fr;gap:24px}.footer-main{grid-column:1/-1}}
 @media(max-width:390px){.hero h1{font-size:26px}.product-image-wrap{height:135px}.mini-grid{grid-template-columns:1fr}.section-heading h2{font-size:19px}}
 
-
 /* Extended ChinaBuy pages */
 .header-actions .icon-link{border:0;background:transparent;cursor:pointer;color:var(--ink);font-weight:700}
 .hero .slide{display:flex;align-items:center;justify-content:space-between;gap:24px}
@@ -41,26 +40,262 @@ h1,h2,h3,.logo,.primary-btn,.section-heading h1{font-family:'Unbounded','Space G
 @media(max-width:720px){.delivery-layout{grid-template-columns:1fr}.delivery-summary{position:static}.shipping-option{align-items:flex-start}.shipping-option>strong{font-size:12px}.profile-card{align-items:flex-start}.profile-page h1,.delivery-page h1{font-size:24px}}
 @media(max-width:720px){.profile-link .profile-icon{display:grid}}
 
-html{height:100%}body{min-height:100%;color:#25252b;background-color:#0e0e11;background-image:url('../img/body-bg-dark.webp');background-repeat:no-repeat;background-size:cover;background-position:72% 18%;background-attachment:fixed;transition:background-color .3s;}body[data-theme='light']{background-color:#fdfdfd;background-image:url('../img/body-bg-light.webp');}.footer{background:#000;color:#fff;border-top:1px solid #26262a}.footer .logo{color:#fff}.footer a,.footer small{color:#c8c8cc}.footer .copyright{color:#8f8f96;border-color:#2a2a2e}.header{background:#1c1c20;border-bottom:1px solid #2c2c31}body[data-theme='light'] .header{background:#ffffff;border-bottom:1px solid #ececf0}.header .logo{color:#fff}body[data-theme='light'] .header .logo{color:#25252b}.header .main-nav a,.header .icon-link,.header .cart-button{color:#fff}body[data-theme='light'] .header .main-nav a,body[data-theme='light'] .header .icon-link,body[data-theme='light'] .header .cart-button{color:#303034}.section-heading .eyebrow{color:#ffd9d2;text-shadow:0 1px 4px rgba(0,0,0,.4)}body[data-theme='light'] .section-heading .eyebrow{color:#c03927;text-shadow:none}.section-heading h2{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5)}body[data-theme='light'] .section-heading h2{color:#1e1e24;text-shadow:none}.section-heading .muted{color:#ffe3dd}body[data-theme='light'] .section-heading .muted{color:#7a7a84}.hero{background:rgba(255,255,255,.94)}body[data-theme='light'] .hero{background:rgba(255,255,255,.96)}.benefits{background:rgba(255,255,255,.94)}.benefits small,.benefits{color:#25252b}.empty-state,.delivery-summary,.spec-card,.cart-summary,.category-chip,.mini-product,.recommend-item{background:#fff;color:#25252b}.category-chip{border-color:#fff}.category-chip:hover{border-color:#f45b35;background:#fff2ee}.category-chip.cat-active{border-color:#f45b35;box-shadow:0 0 0 2px #f45b35}body .category-chip:hover,body .category-chip.cat-active{background:#fff2ee;border-color:#f45b35;color:#14141a !important}body .category-chip:hover span,body .category-chip.cat-active span{color:#14141a !important}body .product-card,body .mini-product,body .recommend-item,body .category-chip,body .empty-state,body .spec-card,body .cart-summary,body .delivery-summary,body .cart-row{background:#24242a;border-color:#33333a;color:#ececee}body .product-info{color:#ececee}body .product-info h3 a,body .product-info h3{color:#ececee}body .card-title,body .rating{color:#b7b7c0}body .rating small{color:#9a9aa4}body .product-image-wrap,body .detail-image{background:#1b1b20}body .image-tag{background:#1c1c22;color:#ff7a5c}body[data-theme='light'] .image-tag{background:#fdf6f2;color:#f45b35;border:1px solid #ffe0d4}body[data-theme='light'] .highlight-section{background:#fff}body .product-detail{background:#24242a;border-color:#33333a}body .product-detail .detail-info h1{color:#ececee;text-shadow:none}body .detail-description{color:#c6c6cf;text-shadow:none}body .breadcrumbs span{color:#c8c8cf;text-shadow:none}body .spec-card h2{color:#ececee}body .spec-card dt,body .spec-card dd{color:#c6c6cf}body .checkout-form,body .profile-form,body .delivery-box,body .delivery-summary{background:#24242a;border-color:#33333a}body .checkout-form label,body .checkout-shipping strong{color:#ececee}body .checkout-form input,body .checkout-form textarea,body .profile-form input,body .delivery-destination input{background:#1b1b20;border-color:#36363d;color:#ececee}body .cart-row-info b{color:#ececee}body .quantity button{background:#1b1b20;border-color:#3a3a42;color:#ececee}body .remove-link{color:#a5a5ae}body .benefits{background:#1f1f25;border-color:#33333a}body .benefits b,body .benefits small{color:#ececee}body .mini-product b,body .recommend-item b,body .mini-product span,body .recommend-item div{color:#ececee}body .highlight-section{background:#26262e}body[data-theme='light'] .product-card,body[data-theme='light'] .mini-product,body[data-theme='light'] .recommend-item,body[data-theme='light'] .category-chip,body[data-theme='light'] .empty-state,body[data-theme='light'] .spec-card,body[data-theme='light'] .cart-summary,body[data-theme='light'] .delivery-summary,body[data-theme='light'] .cart-row{background:#fff;border-color:var(--line);color:#25252b}body[data-theme='light'] .mini-product b,body[data-theme='light'] .recommend-item b,body[data-theme='light'] .mini-product span,body[data-theme='light'] .recommend-item div{color:#14141a}body[data-theme='light'] .product-info{color:#25252b}body[data-theme='light'] .product-info h3 a,body[data-theme='light'] .product-info h3{color:#25252b}body[data-theme='light'] .detail-info h1,body[data-theme='light'] .product-page .detail-info h1{color:#25252b}body[data-theme='light'] .product-detail{background:#fff;border-color:var(--line)}body[data-theme='light'] .detail-description{color:#696972}body[data-theme='light'] .spec-card h2,body[data-theme='light'] .spec-card dt,body[data-theme='light'] .spec-card dd,body[data-theme='light'] .cart-row-info b{color:#25252b}body[data-theme='light'] .checkout-form input,body[data-theme='light'] .checkout-form textarea,body[data-theme='light'] .profile-form input{background:#fff;border-color:#e8e8ec;color:#25252b}body[data-theme='light'] .benefits{background:rgba(255,255,255,.94);border-color:var(--line)}body[data-theme='light'] .benefits b,body[data-theme='light'] .benefits small{color:#25252b}.product-detail{background:#fff;border-radius:22px;padding:24px;gap:34px}.breadcrumbs a{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.4)}body[data-theme='light'] .breadcrumbs a{color:#d2311f;text-shadow:none}.breadcrumbs span{color:#ffe3dd}body[data-theme='light'] .breadcrumbs span{color:#8a4a41}.cart-page>.section-heading,.checkout-page>.section-heading,.delivery-page>.section-heading,.profile-page>.section-heading,.legal-page>.section-heading,.dashboard>.section-heading,.success-page>.section-heading{background:rgba(0,0,0,.30);border-radius:18px;padding:16px 20px;margin-bottom:20px}body[data-theme='light'] .cart-page>.section-heading,body[data-theme='light'] .checkout-page>.section-heading,body[data-theme='light'] .delivery-page>.section-heading,body[data-theme='light'] .profile-page>.section-heading,body[data-theme='light'] .legal-page>.section-heading,body[data-theme='light'] .dashboard>.section-heading,body[data-theme='light'] .success-page>.section-heading{background:rgba(0,0,0,.05)}.cart-page>.section-heading h1,.checkout-page>.section-heading h1,.profile-page>.section-heading h1,.legal-page>.section-heading h1,.dashboard>.section-heading h1,.success-page>.section-heading h1{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5)}body[data-theme='light'] .cart-page>.section-heading h1,body[data-theme='light'] .checkout-page>.section-heading h1,body[data-theme='light'] .profile-page>.section-heading h1,body[data-theme='light'] .legal-page>.section-heading h1,body[data-theme='light'] .dashboard>.section-heading h1,body[data-theme='light'] .success-page>.section-heading h1{color:#1e1e24;text-shadow:none}.checkout-form,.profile-form,.delivery-box,.delivery-box,.delivery-summary{background:#fff}.product-page .detail-info h1{color:#25252b;text-shadow:none}.theme-toggle{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:0;cursor:pointer;background:rgba(255,255,255,.18);color:#fff;font-size:15px}body[data-theme='light'] .theme-toggle{background:rgba(0,0,0,.08);color:#303034}
-.delivery-page h1,.delivery-page h2,.delivery-page p,.delivery-page .muted,.delivery-page .delivery-note,.profile-page h1,.profile-page h2,.profile-page p,.profile-page .muted,.legal-page h1,.legal-page h2,.legal-page p,.legal-page .legal-updated{color:#ffffff}.delivery-page .section-heading .muted,.profile-page .section-heading .muted,body .delivery-page .section-heading .muted,body .profile-page .section-heading .muted{color:#ffffff;text-shadow:none}body[data-theme='light'] .delivery-page .section-heading .muted,body[data-theme='light'] .profile-page .section-heading .muted{color:#1a1a1f;text-shadow:none}.delivery-page>.section-heading h1,.profile-page>.section-heading h1,body .delivery-page>.section-heading h1,body .profile-page>.section-heading h1{color:#ffffff;text-shadow:none}body[data-theme='light'] .delivery-page>.section-heading h1,body[data-theme='light'] .profile-page>.section-heading h1,body[data-theme='light'] .profile-page .profile-orders .section-heading h2{color:#1a1a1f;text-shadow:none}body .delivery-page .delivery-summary small,body .delivery-page .delivery-summary .delivery-note,body .delivery-page .shipping-option small{color:#e8e8ea}body .profile-page .profile-orders .section-heading h2{color:#ffffff;text-shadow:none}body .profile-page .empty-state,body[data-theme='light'] .profile-page .empty-state{background:#24242a;border-color:#33333a;color:#ffffff}body .profile-page .empty-state a,body[data-theme='light'] .profile-page .empty-state a{color:#ff8a6b}body .delivery-page .delivery-box,body .delivery-page .delivery-summary,body .profile-page .profile-form,body .profile-page .profile-card,body .profile-page .profile-orders .spec-card{background:#24242a;border-color:#33333a;color:#ffffff}body .delivery-page .delivery-box h2,body .profile-page .profile-form h2,body .profile-page .profile-card h2,body .profile-page .profile-card p,body .profile-page .profile-orders .spec-card h2{color:#ffffff}body[data-theme='light'] .legal-page h1,body[data-theme='light'] .legal-page h2,body[data-theme='light'] .legal-page p,body[data-theme='light'] .legal-page .legal-updated,body[data-theme='light'] .legal-page .eyebrow{color:#1a1a1f;text-shadow:none}body[data-theme='light'] .legal-page a{color:#d2311f}body .staff-login-card{background:#24242a;border-color:#33333a}body .staff-login-card h1,body .staff-login-card legend,body .staff-login-card>label,body .staff-login-card .radio{color:#ececee}body .staff-login-card input{background:#1b1b20;border-color:#36363d;color:#ececee}body .staff-login-card .muted{color:#a5a5ae}body[data-theme='light'] .staff-login-card{background:#fff;border-color:#eeeef1}body[data-theme='light'] .staff-login-card h1,body[data-theme='light'] .staff-login-card legend,body[data-theme='light'] .staff-login-card>label,body[data-theme='light'] .staff-login-card .radio{color:#25252b}body[data-theme='light'] .staff-login-card input{background:#fff;border-color:#e8e8ec;color:#25252b}body[data-theme='light'] .staff-login-card .muted{color:#85858e}
-/* Dark theme contrast fixes */
-body:not([data-theme='light']) .success-page h1,
-body:not([data-theme='light']) .success-page p{color:#f2f2f4}
-body:not([data-theme='light']) .success-page .muted{color:#a5a5ae}
-body:not([data-theme='light']) .product-detail .secondary-btn{color:#ececee;border-color:#3a3a42}
-body:not([data-theme='light']) .product-detail .secondary-btn:hover{color:#ff5a35;border-color:#ff5a35}
-body:not([data-theme='light']) .staff-login-card .radio{color:#ececee}
-body:not([data-theme='light']) .staff-login-card fieldset{color:#ececee}
+/* ============================================================
+   THEME SYSTEM (Исправлено и почищено от конфликтов)
+   ============================================================ */
+
+/* ---------- Базовые настройки темы ---------- */
+html{height:100%}
+body{min-height:100%;color:#25252b;background-color:#0e0e11;background-image:url('../img/body-bg-dark.webp');background-repeat:no-repeat;background-size:cover;background-position:72% 18%;background-attachment:fixed;transition:background-color .3s;}
+body[data-theme='light']{background-color:#fdfdfd;background-image:url('../img/body-bg-light.webp');}
+
+/* ---------- Хедер и Футер ---------- */
+.footer{background:#000;color:#fff;border-top:1px solid #26262a}
+.footer .logo{color:#fff}.footer a,.footer small{color:#c8c8cc}.footer .copyright{color:#8f8f96;border-color:#2a2a2e}
+.header{background:#1c1c20;border-bottom:1px solid #2c2c31}
+body[data-theme='light'] .header{background:#ffffff;border-bottom:1px solid #ececf0}
+.header .logo{color:#fff}
+body[data-theme='light'] .header .logo{color:#25252b}
+.header .main-nav a,.header .icon-link,.header .cart-button{color:#fff}
+body[data-theme='light'] .header .main-nav a,body[data-theme='light'] .header .icon-link,body[data-theme='light'] .header .cart-button{color:#303034}
+
+/* ---------- Заголовки секций ---------- */
+.section-heading .eyebrow{color:#ffd9d2;text-shadow:0 1px 4px rgba(0,0,0,.4)}
+body[data-theme='light'] .section-heading .eyebrow{color:#c03927;text-shadow:none}
+.section-heading h2{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+body[data-theme='light'] .section-heading h2{color:#1e1e24;text-shadow:none}
+.section-heading .muted{color:#ffe3dd}
+body[data-theme='light'] .section-heading .muted{color:#7a7a84}
+
+/* ---------- Баннеры и преимущества ---------- */
+.hero{background:rgba(255,255,255,.94)}
+body[data-theme='light'] .hero{background:rgba(255,255,255,.96)}
+.benefits{background:#1f1f25;border-color:#33333a;color:#ececee}
+.benefits b,.benefits small{color:#ececee}
+body[data-theme='light'] .benefits{background:rgba(255,255,255,.94);border-color:var(--line);color:#25252b}
+body[data-theme='light'] .benefits b,body[data-theme='light'] .benefits small{color:#25252b}
+
+/* ---------- Карточки товаров и категории ---------- */
+.category-chip{background:#24242a;border-color:#33333a;color:#ececee}
+.category-chip:hover, .category-chip.cat-active {border-color:#f45b35;background:#fff2ee;color:#14141a !important;box-shadow:0 0 0 2px #f45b35}
+.category-chip:hover span, .category-chip.cat-active span {color:#14141a !important}
+body[data-theme='light'] .category-chip{background:#fff;border-color:#fff;color:#25252b}
+
+body .product-card,body .mini-product,body .recommend-item,body .empty-state,body .spec-card,body .cart-summary,body .delivery-summary,body .cart-row{background:#24242a;border-color:#33333a;color:#ececee}
+body .product-info,body .product-info h3,body .product-info h3 a{color:#ececee}
+body .card-title,body .rating{color:#b7b7c0}
+body .rating small{color:#9a9aa4}
+body .product-image-wrap,body .detail-image{background:#1b1b20}
+body .image-tag{background:#1c1c22;color:#ff7a5c}
+body .mini-product b,body .recommend-item b,body .mini-product span,body .recommend-item div{color:#ececee}
+body .highlight-section{background:#26262e}
+
+body[data-theme='light'] .product-card,body[data-theme='light'] .mini-product,body[data-theme='light'] .recommend-item,body[data-theme='light'] .empty-state,body[data-theme='light'] .spec-card,body[data-theme='light'] .cart-summary,body[data-theme='light'] .delivery-summary,body[data-theme='light'] .cart-row{background:#fff;border-color:var(--line);color:#25252b}
+body[data-theme='light'] .mini-product b,body[data-theme='light'] .recommend-item b,body[data-theme='light'] .mini-product span,body[data-theme='light'] .recommend-item div{color:#14141a}
+body[data-theme='light'] .product-info, body[data-theme='light'] .product-info h3,body[data-theme='light'] .product-info h3 a{color:#25252b}
+body[data-theme='light'] .image-tag{background:#fdf6f2;color:#f45b35;border:1px solid #ffe0d4}
+body[data-theme='light'] .highlight-section{background:#fff}
+
+/* ---------- Страница товара ---------- */
+.product-detail{background:#24242a;border-radius:22px;padding:24px;gap:34px;border-color:#33333a}
+.detail-info h1{color:#ececee;text-shadow:none}
+.detail-description{color:#c6c6cf;text-shadow:none}
+.spec-card h2{color:#ececee}
+.spec-card dt,.spec-card dd{color:#c6c6cf}
+body[data-theme='light'] .product-detail{background:#fff;border-color:var(--line)}
+body[data-theme='light'] .detail-info h1,body[data-theme='light'] .product-page .detail-info h1{color:#25252b}
+body[data-theme='light'] .detail-description{color:#696972}
+body[data-theme='light'] .spec-card h2,body[data-theme='light'] .spec-card dt,body[data-theme='light'] .spec-card dd{color:#25252b}
+
+/* ---------- Хлебные крошки ---------- */
+.breadcrumbs a{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+.breadcrumbs span{color:#c8c8cf;text-shadow:none}
+body[data-theme='light'] .breadcrumbs a{color:#d2311f;text-shadow:none}
+body[data-theme='light'] .breadcrumbs span{color:#8a4a41}
+
+/* ---------- Формы и Корзина ---------- */
+.checkout-form,.profile-form,.delivery-box,.delivery-summary{background:#24242a;border-color:#33333a}
+.checkout-form label,.checkout-shipping strong{color:#ececee}
+.checkout-form input,.checkout-form textarea,.profile-form input,.delivery-destination input{background:#1b1b20;border-color:#36363d;color:#ececee}
+.checkout-form input::placeholder{color:#8f8f98}
+.checkout-shipping{background:#24242a;border-color:#33333a}
+.checkout-shipping span{color:#a5a5ae}
+.checkout-shipping strong{color:#f2f2f4}
+.checkout-shipping a{color:#ff8a6b}
+.checkout-total{color:#f2f2f4;border-color:#33333a}
+.checkout-total span{color:#a5a5ae}
+.shipping-option{border-color:#33333a}
+.shipping-option:has(input:checked){background:#2f2f37;box-shadow:0 0 0 2px #ff5a3522}
+.cart-row-info b{color:#ececee}
+.quantity button{background:#1b1b20;border-color:#3a3a42;color:#ececee}
+.remove-link{color:#a5a5ae}
+
+body[data-theme='light'] .checkout-form,body[data-theme='light'] .profile-form,body[data-theme='light'] .delivery-box,body[data-theme='light'] .delivery-summary{background:#fff;border-color:var(--line)}
+body[data-theme='light'] .checkout-form label{color:#25252b}
+body[data-theme='light'] .checkout-form input,body[data-theme='light'] .checkout-form textarea,body[data-theme='light'] .profile-form input,body[data-theme='light'] .delivery-destination input{background:#fff;border-color:#e8e8ec;color:#25252b}
+body[data-theme='light'] .cart-row-info b{color:#25252b}
+body[data-theme='light'] .quantity button{background:#fff;border-color:var(--line);color:#25252b}
+body[data-theme='light'] .status-form select{background:#fff;border-color:var(--line);color:#25252b}
+
+/* ИСПРАВЛЕНИЕ: Способы доставки и выбор тарифа */
+body[data-theme='light'] .checkout-shipping{background:#fff7f3;border:1px solid #ffebd9}
+body[data-theme='light'] .checkout-shipping span{color:#85858e}
+body[data-theme='light'] .checkout-shipping strong{color:#25252b}
+body[data-theme='light'] .checkout-shipping a{color:var(--orange)}
+
+body[data-theme='light'] .shipping-option{background:#fff;border-color:#eeeef1;color:#25252b}
+body[data-theme='light'] .shipping-option:has(input:checked){background:#fff8f5;border-color:var(--orange);box-shadow:0 0 0 2px #ff5a3510}
+body[data-theme='light'] .shipping-option b{color:#25252b}
+body[data-theme='light'] .shipping-option small{color:#85858e}
+
+/* ИСПРАВЛЕНИЕ: Форма оформления заказа и оплата */
+body:not([data-theme='light']) .checkout-form input:not([type=hidden]):not([type=radio]),
+body:not([data-theme='light']) .checkout-form textarea {
+  background: #1b1b20;
+  border-color: #36363d;
+  color: #ececee;
+}
+body:not([data-theme='light']) .checkout-form label {
+  color: #ececee;
+}
+body:not([data-theme='light']) .payment-section {
+  background: #24242a;
+  border-color: #33333a;
+  color: #ececee;
+}
+body:not([data-theme='light']) .payment-heading h2,
+body:not([data-theme='light']) .payment-hint {
+  color: #ececee;
+}
+body:not([data-theme='light']) .payment-brand {
+  background: #1b1b20;
+  border-color: #36363d;
+  color: #ececee;
+}
+body:not([data-theme='light']) .payment-brand small {
+  color: #a5a5ae;
+}
+body:not([data-theme='light']) .shipping-option b {
+  color: #ececee;
+}
+body:not([data-theme='light']) .shipping-option small {
+  color: #a5a5ae;
+}
+body:not([data-theme='light']) .shipping-option:has(input:checked) {
+  background: #2f2f37;
+}
+body:not([data-theme='light']) .checkout-shipping {
+  background: #24242a;
+  border: 1px solid #33333a;
+}
+body:not([data-theme='light']) .checkout-shipping span {
+  color: #a5a5ae;
+}
+body:not([data-theme='light']) .checkout-shipping strong {
+  color: #f2f2f4;
+}
+body:not([data-theme='light']) .checkout-shipping a {
+  color: #ff8a6b;
+}
+
+/* ---------- Таблицы ---------- */
+table{color:#ececee}
+th{color:#a5a5ae;border-bottom-color:#33333a}
+td{color:#ececee;border-bottom-color:#33333a}
+body[data-theme='light'] table{color:#25252b}
+body[data-theme='light'] th{color:#85858e;border-bottom-color:#eeeef1}
+body[data-theme='light'] td{color:#25252b;border-bottom-color:#eeeef1}
+
+/* ---------- Заголовки страниц ---------- */
+.cart-page>.section-heading,.checkout-page>.section-heading,.delivery-page>.section-heading,.profile-page>.section-heading,.legal-page>.section-heading,.dashboard>.section-heading,.success-page>.section-heading{background:rgba(0,0,0,.30);border-radius:18px;padding:16px 20px;margin-bottom:20px}
+.cart-page>.section-heading h1,.checkout-page>.section-heading h1,.profile-page>.section-heading h1,.legal-page>.section-heading h1,.dashboard>.section-heading h1,.success-page>.section-heading h1,.delivery-page>.section-heading h1{color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.5)}
+
+body[data-theme='light'] .cart-page>.section-heading,body[data-theme='light'] .checkout-page>.section-heading,body[data-theme='light'] .delivery-page>.section-heading,body[data-theme='light'] .profile-page>.section-heading,body[data-theme='light'] .legal-page>.section-heading,body[data-theme='light'] .dashboard>.section-heading,body[data-theme='light'] .success-page>.section-heading{background:rgba(0,0,0,.05)}
+body[data-theme='light'] .cart-page>.section-heading h1,body[data-theme='light'] .checkout-page>.section-heading h1,body[data-theme='light'] .profile-page>.section-heading h1,body[data-theme='light'] .legal-page>.section-heading h1,body[data-theme='light'] .dashboard>.section-heading h1,body[data-theme='light'] .success-page>.section-heading h1,body[data-theme='light'] .delivery-page>.section-heading h1{color:#1e1e24;text-shadow:none}
+
+/* ---------- Личный кабинет / Доставка / Юридические страницы ---------- */
+.delivery-page h1,.delivery-page h2,.delivery-page p,.delivery-page .muted,.delivery-page .delivery-note,.profile-page h1,.profile-page h2,.profile-page p,.profile-page .muted,.legal-page h1,.legal-page h2,.legal-page p,.legal-page .legal-updated,.profile-page .profile-orders .section-heading h2{color:#ffffff;text-shadow:none}
+.delivery-page .section-heading .muted,.profile-page .section-heading .muted{color:#ffffff;text-shadow:none}
+.delivery-page .delivery-summary small,.delivery-page .delivery-summary .delivery-note,.delivery-page .shipping-option small{color:#e8e8ea}
+.profile-page .profile-card{background:#24242a;border-color:#33333a;color:#ffffff}
+.profile-page .profile-card h2,.profile-page .profile-card p{color:#ffffff}
+.profile-page .empty-state{background:#24242a;border-color:#33333a;color:#ffffff}
+.profile-page .empty-state a{color:#ff8a6b}
+
+body[data-theme='light'] .delivery-page .section-heading .muted,body[data-theme='light'] .profile-page .section-heading .muted{color:#1a1a1f;text-shadow:none}
+body[data-theme='light'] .profile-page .profile-orders .section-heading h2{color:#1a1a1f}
+body[data-theme='light'] .legal-page h1,body[data-theme='light'] .legal-page h2,body[data-theme='light'] .legal-page p,body[data-theme='light'] .legal-page .legal-updated,body[data-theme='light'] .legal-page .eyebrow{color:#1a1a1f;text-shadow:none}
+body[data-theme='light'] .legal-page a{color:#d2311f}
+body[data-theme='light'] .profile-page .profile-card{background:#fff;border-color:#eeeef1;color:#25252b}
+body[data-theme='light'] .profile-page .profile-card h2{color:#25252b}
+body[data-theme='light'] .profile-page .profile-card p{color:#85858e}
+
+/* ---------- Панель персонала и вспомогательные элементы ---------- */
+.staff-login-card{background:#24242a;border-color:#33333a}
+.staff-login-card h1,.staff-login-card legend,.staff-login-card>label,.staff-login-card .radio,.staff-login-card fieldset{color:#ececee}
+.staff-login-card input{background:#1b1b20;border-color:#36363d;color:#ececee}
+.staff-login-card .muted{color:#a5a5ae}
 .staff-login-card .radio span{color:inherit}
-body:not([data-theme='light']) .dashboard .secondary-btn{color:#ececee;border-color:#3a3a42}
-body:not([data-theme='light']) .checkout-form input:not([type=hidden]):not([type=radio]){background:#1b1b20;border-color:#36363d;color:#ececee}
-body:not([data-theme='light']) .checkout-form input::placeholder{color:#8f8f98}
-body:not([data-theme='light']) .checkout-shipping{background:#24242a;border-color:#33333a}
-body:not([data-theme='light']) .checkout-shipping span{color:#a5a5ae}
-body:not([data-theme='light']) .checkout-shipping strong{color:#f2f2f4}
-body:not([data-theme='light']) .checkout-shipping a{color:#ff8a6b}
-body:not([data-theme='light']) .checkout-total{color:#f2f2f4;border-color:#33333a}
-body:not([data-theme='light']) .checkout-total span{color:#a5a5ae}
-body:not([data-theme='light']) .shipping-option{border-color:#33333a}
-body:not([data-theme='light']) .shipping-option:has(input:checked){background:#2f2f37;box-shadow:0 0 0 2px #ff5a3522}
+body[data-theme='light'] .staff-login-card{background:#fff;border-color:#eeeef1}
+body[data-theme='light'] .staff-login-card h1,body[data-theme='light'] .staff-login-card legend,body[data-theme='light'] .staff-login-card>label,body[data-theme='light'] .staff-login-card .radio{color:#25252b}
+body[data-theme='light'] .staff-login-card input{background:#fff;border-color:#e8e8ec;color:#25252b}
+body[data-theme='light'] .staff-login-card .muted{color:#85858e}
+
+/* ИСПРАВЛЕНИЕ: Кнопка secondary-btn (Выйти, Назад и т.д.) */
+.secondary-btn{color:#25252b;border-color:#e7e7e9}
+body[data-theme='light'] .secondary-btn{color:#25252b !important;border-color:#e7e7e9 !important}
+body[data-theme='light'] .secondary-btn:hover{color:#ff5a35 !important;border-color:#ff5a35 !important}
+body:not([data-theme='light']) .secondary-btn,body:not([data-theme='light']) .product-detail .secondary-btn,body:not([data-theme='light']) .dashboard .secondary-btn{color:#ececee !important;border-color:#3a3a42 !important}
+body:not([data-theme='light']) .secondary-btn:hover,body:not([data-theme='light']) .product-detail .secondary-btn:hover{color:#ff5a35 !important;border-color:#ff5a35 !important}
+.product-detail .secondary-btn,.dashboard .secondary-btn{background:transparent}
+
+/* ИСПРАВЛЕНИЕ: Модальное окно авторизации */
+.modal{background:white;color:var(--ink)}
+body[data-theme='light'] .modal{background:white;color:var(--ink)}
+body:not([data-theme='light']) .modal{background:#24242a;color:#ececee}
+body:not([data-theme='light']) .modal h2{color:#ececee}
+
+.auth-tabs{background:#f5f5f6}
+body[data-theme='light'] .auth-tabs{background:#f5f5f6}
+body:not([data-theme='light']) .auth-tabs{background:#1b1b20}
+.auth-tabs button{color:#777}
+body[data-theme='light'] .auth-tabs button{color:#777}
+body:not([data-theme='light']) .auth-tabs button{color:#a5a5ae}
+.auth-tabs button.active{background:white;color:var(--orange)}
+body[data-theme='light'] .auth-tabs button.active{background:white;color:var(--orange)}
+body:not([data-theme='light']) .auth-tabs button.active{background:#33333a;color:var(--orange)}
+
+.auth-form label{color:var(--ink)}
+body:not([data-theme='light']) .auth-form label{color:#ececee}
+
+/* ИСПРАВЛЕНИЕ: Поля ввода в модальном окне на компьютере */
+.auth-form input{background:#fff;border-color:#e7e7e9;color:var(--ink)}
+body[data-theme='light'] .auth-form input{background:#fff;border-color:#e7e7e9;color:var(--ink)}
+body:not([data-theme='light']) .auth-form input{background:#1b1b20;border-color:#36363d;color:#ececee}
+
+.modal-note{color:var(--muted)}
+body:not([data-theme='light']) .modal-note{color:#a5a5ae}
+
+.success-page h1,.success-page p{color:#f2f2f4}
+.success-page .muted{color:#a5a5ae}
+body[data-theme='light'] .success-page h1,body[data-theme='light'] .success-page p{color:#1a1a1f}
+body[data-theme='light'] .success-page .muted{color:#85858e}
+
+.theme-toggle{display:flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;border:0;cursor:pointer;background:rgba(255,255,255,.18);color:#fff;font-size:15px}
+body[data-theme='light'] .theme-toggle{background:rgba(0,0,0,.08);color:#303034}
+
 @media(max-width:720px){.menu-toggle{display:none}.main-nav{display:flex;order:6;width:100%;padding:0 0 4px;justify-content:space-between}.search{order:5}}
+/* TEST FIX: delivery order text on dark background */
+body:not([data-theme='light']) .delivery-order-row,
+body:not([data-theme='light']) .delivery-order-row span,
+body:not([data-theme='light']) .delivery-order-row b,
+body:not([data-theme='light']) .delivery-subtotal,
+body:not([data-theme='light']) .delivery-subtotal span,
+body:not([data-theme='light']) .delivery-subtotal b,
+body:not([data-theme='light']) .delivery-subtotal strong{color:#ececee}
+
+/* TEST FIX: load more button on light background in dark theme */
+body:not([data-theme='light']) .load-more-wrap .secondary-btn{color:var(--orange)!important;border-color:#ffd1c4!important;background:#fff7f3}
+body:not([data-theme='light']) .load-more-wrap .secondary-btn:hover{color:#fff!important;background:var(--orange);border-color:var(--orange)!important}
+/* TEST FIX: small label in selected payment card */
+body:not([data-theme='light']) .payment-option input:checked + .payment-brand small{color:#777984}
