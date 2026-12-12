@@ -1,0 +1,1652 @@
+[
+  {
+    "index": 1,
+    "ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "titles": [
+      "Беспроводные наушники",
+      "Умные часы",
+      "Портативная колонка",
+      "Беспроводные TWS-наушники"
+    ],
+    "queries": [
+      "wireless headphones",
+      "smartwatch",
+      "bluetooth speaker",
+      "true wireless earbuds"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: wireless headphones. Top-right: smartwatch. Bottom-left: bluetooth speaker. Bottom-right: true wireless earbuds. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 2,
+    "ids": [
+      5,
+      6,
+      7,
+      8
+    ],
+    "titles": [
+      "Пауэрбанк 20000 мА·ч",
+      "Зарядное устройство USB-C",
+      "Беспроводная зарядная станция",
+      "Игровая мышь"
+    ],
+    "queries": [
+      "power bank",
+      "usb c charger",
+      "wireless charging pad",
+      "gaming mouse"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: power bank. Top-right: usb c charger. Bottom-left: wireless charging pad. Bottom-right: gaming mouse. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 3,
+    "ids": [
+      9,
+      10,
+      11,
+      12
+    ],
+    "titles": [
+      "Механическая клавиатура",
+      "Веб-камера Full HD",
+      "Портативный SSD",
+      "USB-флеш-накопитель 128 ГБ"
+    ],
+    "queries": [
+      "mechanical keyboard",
+      "webcam",
+      "portable ssd",
+      "usb flash drive"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: mechanical keyboard. Top-right: webcam. Bottom-left: portable ssd. Bottom-right: usb flash drive. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 4,
+    "ids": [
+      13,
+      14,
+      15,
+      16
+    ],
+    "titles": [
+      "Bluetooth-адаптер",
+      "USB-хаб на 4 порта",
+      "Подставка для ноутбука",
+      "Охлаждающая подставка для ноутбука"
+    ],
+    "queries": [
+      "bluetooth adapter",
+      "usb hub",
+      "laptop stand",
+      "laptop cooling pad"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: bluetooth adapter. Top-right: usb hub. Bottom-left: laptop stand. Bottom-right: laptop cooling pad. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 5,
+    "ids": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "titles": [
+      "Компьютерная гарнитура",
+      "Игровой коврик для мыши",
+      "Петличный микрофон",
+      "Кольцевая лампа для съёмки"
+    ],
+    "queries": [
+      "gaming headset",
+      "mouse pad",
+      "lavalier microphone",
+      "ring light"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: gaming headset. Top-right: mouse pad. Bottom-left: lavalier microphone. Bottom-right: ring light. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 6,
+    "ids": [
+      21,
+      22,
+      23,
+      24
+    ],
+    "titles": [
+      "Штатив для смартфона",
+      "Стабилизатор для телефона",
+      "Экшн-камера",
+      "Мини-проектор"
+    ],
+    "queries": [
+      "phone tripod",
+      "phone gimbal",
+      "action camera",
+      "mini projector"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: phone tripod. Top-right: phone gimbal. Bottom-left: action camera. Bottom-right: mini projector. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 7,
+    "ids": [
+      25,
+      26,
+      27,
+      28
+    ],
+    "titles": [
+      "Электронная книга",
+      "Планшет для рисования",
+      "Графический планшет",
+      "Цифровой будильник"
+    ],
+    "queries": [
+      "e-reader",
+      "drawing tablet",
+      "graphics tablet",
+      "digital alarm clock"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: e-reader. Top-right: drawing tablet. Bottom-left: graphics tablet. Bottom-right: digital alarm clock. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 8,
+    "ids": [
+      29,
+      30,
+      31,
+      32
+    ],
+    "titles": [
+      "Умная LED-лампочка",
+      "Светодиодная лента RGB",
+      "Датчик температуры Wi-Fi",
+      "Умная розетка"
+    ],
+    "queries": [
+      "smart led bulb",
+      "led strip",
+      "wifi temperature sensor",
+      "smart plug"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: smart led bulb. Top-right: led strip. Bottom-left: wifi temperature sensor. Bottom-right: smart plug. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 9,
+    "ids": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "titles": [
+      "Роутер Wi-Fi",
+      "Портативный радиоприёмник",
+      "MP3-плеер",
+      "Игровой контроллер Bluetooth"
+    ],
+    "queries": [
+      "wifi router",
+      "portable radio",
+      "mp3 player",
+      "game controller"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: wifi router. Top-right: portable radio. Bottom-left: mp3 player. Bottom-right: game controller. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 10,
+    "ids": [
+      37,
+      38,
+      39,
+      40
+    ],
+    "titles": [
+      "Портативная игровая консоль",
+      "Защитное стекло для смартфона",
+      "Чехол для смартфона",
+      "Автомобильный держатель телефона"
+    ],
+    "queries": [
+      "handheld game console",
+      "phone screen protector",
+      "phone case",
+      "car phone holder"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: handheld game console. Top-right: phone screen protector. Bottom-left: phone case. Bottom-right: car phone holder. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 11,
+    "ids": [
+      41,
+      42,
+      43,
+      44
+    ],
+    "titles": [
+      "Автомобильное зарядное устройство",
+      "Трекер для поиска вещей",
+      "Цифровой кухонный термометр",
+      "Электронные весы"
+    ],
+    "queries": [
+      "car charger",
+      "bluetooth tracker",
+      "kitchen thermometer",
+      "digital kitchen scale"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: car charger. Top-right: bluetooth tracker. Bottom-left: kitchen thermometer. Bottom-right: digital kitchen scale. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 12,
+    "ids": [
+      45,
+      46,
+      47,
+      48
+    ],
+    "titles": [
+      "Мини-вентилятор USB",
+      "Электрическая зубная щётка",
+      "Ирригатор портативный",
+      "Массажёр для шеи"
+    ],
+    "queries": [
+      "usb fan",
+      "electric toothbrush",
+      "water flosser",
+      "neck massager"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: usb fan. Top-right: electric toothbrush. Bottom-left: water flosser. Bottom-right: neck massager. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 13,
+    "ids": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "titles": [
+      "Портативный очиститель воздуха",
+      "Компактный увлажнитель воздуха",
+      "Худи базовое",
+      "Кроссовки повседневные"
+    ],
+    "queries": [
+      "air purifier",
+      "humidifier",
+      "hoodie",
+      "sneakers"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: air purifier. Top-right: humidifier. Bottom-left: hoodie. Bottom-right: sneakers. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 14,
+    "ids": [
+      53,
+      54,
+      55,
+      56
+    ],
+    "titles": [
+      "Футболка oversize",
+      "Футболка базовая",
+      "Свитшот унисекс",
+      "Толстовка на молнии"
+    ],
+    "queries": [
+      "oversized t-shirt",
+      "t-shirt",
+      "sweatshirt",
+      "zip hoodie"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: oversized t-shirt. Top-right: t-shirt. Bottom-left: sweatshirt. Bottom-right: zip hoodie. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 15,
+    "ids": [
+      57,
+      58,
+      59,
+      60
+    ],
+    "titles": [
+      "Спортивные брюки",
+      "Джоггеры",
+      "Джинсы прямого кроя",
+      "Джинсовая куртка"
+    ],
+    "queries": [
+      "track pants",
+      "joggers",
+      "jeans",
+      "denim jacket"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: track pants. Top-right: joggers. Bottom-left: jeans. Bottom-right: denim jacket. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 16,
+    "ids": [
+      61,
+      62,
+      63,
+      64
+    ],
+    "titles": [
+      "Ветровка лёгкая",
+      "Демисезонная куртка",
+      "Пуховик короткий",
+      "Пальто классическое"
+    ],
+    "queries": [
+      "windbreaker",
+      "jacket",
+      "puffer jacket",
+      "coat"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: windbreaker. Top-right: jacket. Bottom-left: puffer jacket. Bottom-right: coat. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 17,
+    "ids": [
+      65,
+      66,
+      67,
+      68
+    ],
+    "titles": [
+      "Кардиган вязаный",
+      "Свитер базовый",
+      "Рубашка хлопковая",
+      "Рубашка oversize"
+    ],
+    "queries": [
+      "cardigan",
+      "sweater",
+      "shirt",
+      "shirt"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: cardigan. Top-right: sweater. Bottom-left: shirt. Bottom-right: shirt. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 18,
+    "ids": [
+      69,
+      70,
+      71,
+      72
+    ],
+    "titles": [
+      "Поло повседневное",
+      "Шорты летние",
+      "Шорты спортивные",
+      "Легинсы женские"
+    ],
+    "queries": [
+      "polo shirt",
+      "shorts",
+      "sports shorts",
+      "leggings"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: polo shirt. Top-right: shorts. Bottom-left: sports shorts. Bottom-right: leggings. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 19,
+    "ids": [
+      73,
+      74,
+      75,
+      76
+    ],
+    "titles": [
+      "Велосипедки",
+      "Платье повседневное",
+      "Платье летнее",
+      "Юбка плиссированная"
+    ],
+    "queries": [
+      "cycling shorts",
+      "dress",
+      "dress",
+      "skirt"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: cycling shorts. Top-right: dress. Bottom-left: dress. Bottom-right: skirt. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 20,
+    "ids": [
+      77,
+      78,
+      79,
+      80
+    ],
+    "titles": [
+      "Юбка джинсовая",
+      "Брюки широкие",
+      "Брюки классические",
+      "Лонгслив хлопковый"
+    ],
+    "queries": [
+      "skirt",
+      "trousers",
+      "trousers",
+      "long sleeve shirt"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: skirt. Top-right: trousers. Bottom-left: trousers. Bottom-right: long sleeve shirt. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 21,
+    "ids": [
+      81,
+      82,
+      83,
+      84
+    ],
+    "titles": [
+      "Топ базовый",
+      "Майка спортивная",
+      "Пижама хлопковая",
+      "Домашний костюм"
+    ],
+    "queries": [
+      "women top",
+      "tank top",
+      "pajamas",
+      "loungewear"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: women top. Top-right: tank top. Bottom-left: pajamas. Bottom-right: loungewear. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 22,
+    "ids": [
+      85,
+      86,
+      87,
+      88
+    ],
+    "titles": [
+      "Носки комплект 5 пар",
+      "Термобельё комплект",
+      "Перчатки зимние",
+      "Шапка вязаная"
+    ],
+    "queries": [
+      "socks",
+      "thermal underwear",
+      "winter gloves",
+      "knitted hat"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: socks. Top-right: thermal underwear. Bottom-left: winter gloves. Bottom-right: knitted hat. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 23,
+    "ids": [
+      89,
+      90,
+      91,
+      92
+    ],
+    "titles": [
+      "Панама хлопковая",
+      "Кепка бейсболка",
+      "Пляжные шлёпанцы",
+      "Сандалии повседневные"
+    ],
+    "queries": [
+      "bucket hat",
+      "baseball cap",
+      "flip flops",
+      "sandals"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: bucket hat. Top-right: baseball cap. Bottom-left: flip flops. Bottom-right: sandals. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 24,
+    "ids": [
+      93,
+      94,
+      95,
+      96
+    ],
+    "titles": [
+      "Ботинки демисезонные",
+      "Кеды тканевые",
+      "Кроссовки беговые",
+      "Бюстгальтер спортивный"
+    ],
+    "queries": [
+      "boots",
+      "canvas shoes",
+      "running shoes",
+      "sports bra"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: boots. Top-right: canvas shoes. Bottom-left: running shoes. Bottom-right: sports bra. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 25,
+    "ids": [
+      97,
+      98,
+      99,
+      100
+    ],
+    "titles": [
+      "Плавки мужские",
+      "Купальник слитный",
+      "Плащ-дождевик",
+      "Жилет утеплённый"
+    ],
+    "queries": [
+      "swim trunks",
+      "swimsuit",
+      "raincoat",
+      "vest"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: swim trunks. Top-right: swimsuit. Bottom-left: raincoat. Bottom-right: vest. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 26,
+    "ids": [
+      101,
+      102,
+      103,
+      104
+    ],
+    "titles": [
+      "Настольная LED-лампа",
+      "Термокружка 350 мл",
+      "Органайзер для хранения",
+      "Набор контейнеров для кухни"
+    ],
+    "queries": [
+      "desk lamp",
+      "travel mug",
+      "storage organizer",
+      "food containers"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: desk lamp. Top-right: travel mug. Bottom-left: storage organizer. Bottom-right: food containers. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 27,
+    "ids": [
+      105,
+      106,
+      107,
+      108
+    ],
+    "titles": [
+      "Бутылка для воды стеклянная",
+      "Кружка керамическая",
+      "Тарелки набор 4 шт.",
+      "Столовые приборы набор"
+    ],
+    "queries": [
+      "glass water bottle",
+      "ceramic mug",
+      "dinner plates",
+      "cutlery set"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: glass water bottle. Top-right: ceramic mug. Bottom-left: dinner plates. Bottom-right: cutlery set. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 28,
+    "ids": [
+      109,
+      110,
+      111,
+      112
+    ],
+    "titles": [
+      "Сковорода антипригарная",
+      "Кастрюля компактная",
+      "Форма для выпечки",
+      "Силиконовый коврик для кухни"
+    ],
+    "queries": [
+      "frying pan",
+      "saucepan",
+      "baking pan",
+      "silicone mat"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: frying pan. Top-right: saucepan. Bottom-left: baking pan. Bottom-right: silicone mat. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 29,
+    "ids": [
+      113,
+      114,
+      115,
+      116
+    ],
+    "titles": [
+      "Дозатор для мыла",
+      "Держатель для зубных щёток",
+      "Полка для ванной",
+      "Коврик для ванной"
+    ],
+    "queries": [
+      "soap dispenser",
+      "toothbrush holder",
+      "bathroom shelf",
+      "bath mat"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: soap dispenser. Top-right: toothbrush holder. Bottom-left: bathroom shelf. Bottom-right: bath mat. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 30,
+    "ids": [
+      117,
+      118,
+      119,
+      120
+    ],
+    "titles": [
+      "Корзина для белья",
+      "Органайзер для шкафа",
+      "Коробка для хранения",
+      "Вакуумные пакеты для одежды"
+    ],
+    "queries": [
+      "laundry basket",
+      "closet organizer",
+      "storage box",
+      "vacuum storage bags"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: laundry basket. Top-right: closet organizer. Bottom-left: storage box. Bottom-right: vacuum storage bags. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 31,
+    "ids": [
+      121,
+      122,
+      123,
+      124
+    ],
+    "titles": [
+      "Настенный крючок набор",
+      "Вешалки комплект 10 шт.",
+      "Зеркало настольное",
+      "Зеркало настенное"
+    ],
+    "queries": [
+      "wall hooks",
+      "clothes hangers",
+      "table mirror",
+      "wall mirror"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: wall hooks. Top-right: clothes hangers. Bottom-left: table mirror. Bottom-right: wall mirror. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 32,
+    "ids": [
+      125,
+      126,
+      127,
+      128
+    ],
+    "titles": [
+      "Декоративная подушка",
+      "Плед мягкий",
+      "Комплект постельного белья",
+      "Набор полотенец"
+    ],
+    "queries": [
+      "throw pillow",
+      "blanket",
+      "bedding set",
+      "towel set"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: throw pillow. Top-right: blanket. Bottom-left: bedding set. Bottom-right: towel set. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 33,
+    "ids": [
+      129,
+      130,
+      131,
+      132
+    ],
+    "titles": [
+      "Шторы светонепроницаемые",
+      "Коврик придверный",
+      "Аромадиффузор",
+      "Свеча ароматическая"
+    ],
+    "queries": [
+      "blackout curtains",
+      "doormat",
+      "reed diffuser",
+      "scented candle"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: blackout curtains. Top-right: doormat. Bottom-left: reed diffuser. Bottom-right: scented candle. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 34,
+    "ids": [
+      133,
+      134,
+      135,
+      136
+    ],
+    "titles": [
+      "Увлажнитель воздуха для комнаты",
+      "Мини-вентилятор настольный",
+      "Ночник LED",
+      "Гирлянда интерьерная"
+    ],
+    "queries": [
+      "room humidifier",
+      "desk fan",
+      "night light",
+      "string lights"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: room humidifier. Top-right: desk fan. Bottom-left: night light. Bottom-right: string lights. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 35,
+    "ids": [
+      137,
+      138,
+      139,
+      140
+    ],
+    "titles": [
+      "Настенные часы",
+      "Рамка для фотографий",
+      "Ваза стеклянная",
+      "Искусственное растение"
+    ],
+    "queries": [
+      "wall clock",
+      "picture frame",
+      "glass vase",
+      "artificial plant"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: wall clock. Top-right: picture frame. Bottom-left: glass vase. Bottom-right: artificial plant. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 36,
+    "ids": [
+      141,
+      142,
+      143,
+      144
+    ],
+    "titles": [
+      "Складной столик",
+      "Подставка для ноутбука деревянная",
+      "Мусорное ведро с крышкой",
+      "Щётка для уборки"
+    ],
+    "queries": [
+      "folding table",
+      "wooden laptop stand",
+      "trash can",
+      "cleaning brush"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: folding table. Top-right: wooden laptop stand. Bottom-left: trash can. Bottom-right: cleaning brush. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 37,
+    "ids": [
+      145,
+      146,
+      147,
+      148
+    ],
+    "titles": [
+      "Швабра с распылителем",
+      "Набор салфеток из микрофибры",
+      "Сушилка для посуды",
+      "Термосумка для продуктов"
+    ],
+    "queries": [
+      "spray mop",
+      "microfiber cloths",
+      "dish rack",
+      "insulated bag"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: spray mop. Top-right: microfiber cloths. Bottom-left: dish rack. Bottom-right: insulated bag. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 38,
+    "ids": [
+      149,
+      150,
+      151,
+      152
+    ],
+    "titles": [
+      "Электрический вспениватель молока",
+      "Ручной измельчитель продуктов",
+      "Набор кистей для макияжа",
+      "Органайзер для косметики"
+    ],
+    "queries": [
+      "milk frother",
+      "food chopper",
+      "makeup brush set",
+      "cosmetic organizer"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: milk frother. Top-right: food chopper. Bottom-left: makeup brush set. Bottom-right: cosmetic organizer. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 39,
+    "ids": [
+      153,
+      154,
+      155,
+      156
+    ],
+    "titles": [
+      "Косметичка дорожная",
+      "Спонжи для макияжа набор",
+      "Зеркало с подсветкой",
+      "Расчёска массажная"
+    ],
+    "queries": [
+      "travel cosmetic bag",
+      "makeup sponges",
+      "lighted makeup mirror",
+      "scalp massager"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: travel cosmetic bag. Top-right: makeup sponges. Bottom-left: lighted makeup mirror. Bottom-right: scalp massager. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 40,
+    "ids": [
+      157,
+      158,
+      159,
+      160
+    ],
+    "titles": [
+      "Расчёска складная",
+      "Заколки для волос набор",
+      "Резинки для волос набор",
+      "Ободок для волос"
+    ],
+    "queries": [
+      "folding comb",
+      "hair clips",
+      "hair ties",
+      "headband"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: folding comb. Top-right: hair clips. Bottom-left: hair ties. Bottom-right: headband. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 41,
+    "ids": [
+      161,
+      162,
+      163,
+      164
+    ],
+    "titles": [
+      "Повязка для умывания",
+      "Крабик для волос",
+      "Фен компактный",
+      "Выпрямитель для волос"
+    ],
+    "queries": [
+      "face wash headband",
+      "hair claw clip",
+      "compact hair dryer",
+      "hair straightener"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: face wash headband. Top-right: hair claw clip. Bottom-left: compact hair dryer. Bottom-right: hair straightener. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 42,
+    "ids": [
+      165,
+      166,
+      167,
+      168
+    ],
+    "titles": [
+      "Плойка для локонов",
+      "Массажёр для кожи головы",
+      "Щётка для очищения лица",
+      "Роллер для лица"
+    ],
+    "queries": [
+      "curling iron",
+      "scalp massager",
+      "facial cleansing brush",
+      "face roller"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: curling iron. Top-right: scalp massager. Bottom-left: facial cleansing brush. Bottom-right: face roller. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 43,
+    "ids": [
+      169,
+      170,
+      171,
+      172
+    ],
+    "titles": [
+      "Скребок гуаша",
+      "Маска для сна",
+      "Набор маникюрных инструментов",
+      "Пилка электрическая"
+    ],
+    "queries": [
+      "gua sha",
+      "sleep mask",
+      "manicure set",
+      "electric nail file"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: gua sha. Top-right: sleep mask. Bottom-left: manicure set. Bottom-right: electric nail file. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 44,
+    "ids": [
+      173,
+      174,
+      175,
+      176
+    ],
+    "titles": [
+      "Лампа для маникюра UV",
+      "Набор типс для ногтей",
+      "Подставка для лака",
+      "Дорожный флакон для косметики"
+    ],
+    "queries": [
+      "uv nail lamp",
+      "nail tips",
+      "nail polish stand",
+      "travel bottle"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: uv nail lamp. Top-right: nail tips. Bottom-left: nail polish stand. Bottom-right: travel bottle. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 45,
+    "ids": [
+      177,
+      178,
+      179,
+      180
+    ],
+    "titles": [
+      "Флакон-распылитель",
+      "Дозатор для крема",
+      "Косметический шпатель набор",
+      "Повязка косметическая"
+    ],
+    "queries": [
+      "spray bottle",
+      "cream dispenser",
+      "cosmetic spatula",
+      "spa headband"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: spray bottle. Top-right: cream dispenser. Bottom-left: cosmetic spatula. Bottom-right: spa headband. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 46,
+    "ids": [
+      181,
+      182,
+      183,
+      184
+    ],
+    "titles": [
+      "Мочалка для душа",
+      "Массажная щётка для тела",
+      "Пемза для стоп",
+      "Пилка для ног набор"
+    ],
+    "queries": [
+      "shower loofah",
+      "body massage brush",
+      "pumice stone",
+      "foot file"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: shower loofah. Top-right: body massage brush. Bottom-left: pumice stone. Bottom-right: foot file. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 47,
+    "ids": [
+      185,
+      186,
+      187,
+      188
+    ],
+    "titles": [
+      "Щипцы для завивки ресниц",
+      "Аппликаторы для теней",
+      "Палетка для макияжа",
+      "Кейс для хранения косметики"
+    ],
+    "queries": [
+      "eyelash curler",
+      "eyeshadow applicators",
+      "eyeshadow palette",
+      "makeup case"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: eyelash curler. Top-right: eyeshadow applicators. Bottom-left: eyeshadow palette. Bottom-right: makeup case. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 48,
+    "ids": [
+      189,
+      190,
+      191,
+      192
+    ],
+    "titles": [
+      "Чехол для кистей",
+      "Сумка-органайзер дорожная",
+      "Электрический триммер",
+      "Триммер для бровей"
+    ],
+    "queries": [
+      "brush case",
+      "travel organizer bag",
+      "electric trimmer",
+      "eyebrow trimmer"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: brush case. Top-right: travel organizer bag. Bottom-left: electric trimmer. Bottom-right: eyebrow trimmer. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 49,
+    "ids": [
+      193,
+      194,
+      195,
+      196
+    ],
+    "titles": [
+      "Эпилятор компактный",
+      "Щётка для укладки волос",
+      "Полотенце-тюрбан для волос",
+      "Шапочка для душа"
+    ],
+    "queries": [
+      "epilator",
+      "hot air brush",
+      "hair towel wrap",
+      "shower cap"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: epilator. Top-right: hot air brush. Bottom-left: hair towel wrap. Bottom-right: shower cap. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 50,
+    "ids": [
+      197,
+      198,
+      199,
+      200
+    ],
+    "titles": [
+      "Набор баночек для путешествий",
+      "Мыльница дорожная",
+      "Косметическое зеркало карманное",
+      "Набор аксессуаров для ухода"
+    ],
+    "queries": [
+      "travel jars",
+      "travel soap dish",
+      "pocket mirror",
+      "grooming kit"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: travel jars. Top-right: travel soap dish. Bottom-left: pocket mirror. Bottom-right: grooming kit. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 51,
+    "ids": [
+      201,
+      202,
+      203,
+      204
+    ],
+    "titles": [
+      "Рюкзак городской",
+      "Сумка через плечо",
+      "Кошелёк компактный",
+      "Картхолдер для карт"
+    ],
+    "queries": [
+      "city backpack",
+      "crossbody bag",
+      "compact wallet",
+      "card holder"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: city backpack. Top-right: crossbody bag. Bottom-left: compact wallet. Bottom-right: card holder. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 52,
+    "ids": [
+      205,
+      206,
+      207,
+      208
+    ],
+    "titles": [
+      "Сумка-шоппер",
+      "Рюкзак мини",
+      "Сумка поясная",
+      "Сумка дорожная"
+    ],
+    "queries": [
+      "tote bag",
+      "mini backpack",
+      "fanny pack",
+      "travel bag"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: tote bag. Top-right: mini backpack. Bottom-left: fanny pack. Bottom-right: travel bag. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 53,
+    "ids": [
+      209,
+      210,
+      211,
+      212
+    ],
+    "titles": [
+      "Чемодан ручная кладь",
+      "Органайзер для документов",
+      "Обложка для паспорта",
+      "Ключница"
+    ],
+    "queries": [
+      "carry-on suitcase",
+      "document organizer",
+      "passport cover",
+      "key holder"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: carry-on suitcase. Top-right: document organizer. Bottom-left: passport cover. Bottom-right: key holder. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 54,
+    "ids": [
+      213,
+      214,
+      215,
+      216
+    ],
+    "titles": [
+      "Ремень классический",
+      "Ремень тканевый",
+      "Солнцезащитные очки",
+      "Очки с прозрачной оправой"
+    ],
+    "queries": [
+      "belt",
+      "belt",
+      "sunglasses",
+      "clear frame glasses"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: belt. Top-right: belt. Bottom-left: sunglasses. Bottom-right: clear frame glasses. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 55,
+    "ids": [
+      217,
+      218,
+      219,
+      220
+    ],
+    "titles": [
+      "Чехол для очков",
+      "Наручные часы классические",
+      "Ремешок для часов",
+      "Браслет минималистичный"
+    ],
+    "queries": [
+      "glasses case",
+      "wristwatch",
+      "watch strap",
+      "bracelet"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: glasses case. Top-right: wristwatch. Bottom-left: watch strap. Bottom-right: bracelet. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 56,
+    "ids": [
+      221,
+      222,
+      223,
+      224
+    ],
+    "titles": [
+      "Цепочка с подвеской",
+      "Кольцо набор",
+      "Серьги-гвоздики",
+      "Серьги-кольца"
+    ],
+    "queries": [
+      "pendant necklace",
+      "ring set",
+      "stud earrings",
+      "hoop earrings"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: pendant necklace. Top-right: ring set. Bottom-left: stud earrings. Bottom-right: hoop earrings. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 57,
+    "ids": [
+      225,
+      226,
+      227,
+      228
+    ],
+    "titles": [
+      "Колье лаконичное",
+      "Брошь декоративная",
+      "Заколка-автомат",
+      "Шарф лёгкий"
+    ],
+    "queries": [
+      "necklace",
+      "brooch",
+      "hair clip",
+      "scarf"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: necklace. Top-right: brooch. Bottom-left: hair clip. Bottom-right: scarf. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 58,
+    "ids": [
+      229,
+      230,
+      231,
+      232
+    ],
+    "titles": [
+      "Палантин однотонный",
+      "Перчатки сенсорные",
+      "Кепка хлопковая",
+      "Панама летняя"
+    ],
+    "queries": [
+      "pashmina",
+      "touchscreen gloves",
+      "baseball cap",
+      "bucket hat"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: pashmina. Top-right: touchscreen gloves. Bottom-left: baseball cap. Bottom-right: bucket hat. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 59,
+    "ids": [
+      233,
+      234,
+      235,
+      236
+    ],
+    "titles": [
+      "Шапка бини",
+      "Картхолдер на телефон",
+      "Попсокет для смартфона",
+      "Ремешок для телефона"
+    ],
+    "queries": [
+      "beanie",
+      "phone card holder",
+      "phone grip",
+      "phone strap"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: beanie. Top-right: phone card holder. Bottom-left: phone grip. Bottom-right: phone strap. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 60,
+    "ids": [
+      237,
+      238,
+      239,
+      240
+    ],
+    "titles": [
+      "Брелок металлический",
+      "Брелок мягкая игрушка",
+      "Зонт складной",
+      "Зонт автоматический"
+    ],
+    "queries": [
+      "metal keychain",
+      "plush keychain",
+      "folding umbrella",
+      "automatic umbrella"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: metal keychain. Top-right: plush keychain. Bottom-left: folding umbrella. Bottom-right: automatic umbrella. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 61,
+    "ids": [
+      241,
+      242,
+      243,
+      244
+    ],
+    "titles": [
+      "Обложка для документов",
+      "Бирка для багажа",
+      "Маска для сна дорожная",
+      "Подушка для путешествий"
+    ],
+    "queries": [
+      "document folder",
+      "luggage tag",
+      "travel sleep mask",
+      "travel pillow"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: document folder. Top-right: luggage tag. Bottom-left: travel sleep mask. Bottom-right: travel pillow. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 62,
+    "ids": [
+      245,
+      246,
+      247,
+      248
+    ],
+    "titles": [
+      "Органайзер для проводов",
+      "Чехол для ноутбука",
+      "Сумка для ноутбука",
+      "Папка для документов"
+    ],
+    "queries": [
+      "cable organizer",
+      "laptop sleeve",
+      "laptop bag",
+      "document folder"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: cable organizer. Top-right: laptop sleeve. Bottom-left: laptop bag. Bottom-right: document folder. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 63,
+    "ids": [
+      249,
+      250,
+      251,
+      252
+    ],
+    "titles": [
+      "Косметичка на молнии",
+      "Набор дорожных аксессуаров",
+      "Фитнес-резинки",
+      "Коврик для йоги"
+    ],
+    "queries": [
+      "zip cosmetic bag",
+      "travel accessory set",
+      "resistance bands",
+      "yoga mat"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: zip cosmetic bag. Top-right: travel accessory set. Bottom-left: resistance bands. Bottom-right: yoga mat. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 64,
+    "ids": [
+      253,
+      254,
+      255,
+      256
+    ],
+    "titles": [
+      "Гантели разборные",
+      "Скакалка скоростная",
+      "Эспандер кистевой",
+      "Эспандер ленточный"
+    ],
+    "queries": [
+      "adjustable dumbbells",
+      "speed jump rope",
+      "hand grip strengthener",
+      "resistance band"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: adjustable dumbbells. Top-right: speed jump rope. Bottom-left: hand grip strengthener. Bottom-right: resistance band. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 65,
+    "ids": [
+      257,
+      258,
+      259,
+      260
+    ],
+    "titles": [
+      "Ролик для пресса",
+      "Колесо для пресса",
+      "Массажный ролик для мышц",
+      "Мяч для фитнеса"
+    ],
+    "queries": [
+      "ab roller",
+      "ab wheel",
+      "foam roller",
+      "exercise ball"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: ab roller. Top-right: ab wheel. Bottom-left: foam roller. Bottom-right: exercise ball. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 66,
+    "ids": [
+      261,
+      262,
+      263,
+      264
+    ],
+    "titles": [
+      "Блок для йоги",
+      "Ремень для йоги",
+      "Сумка спортивная",
+      "Бутылка спортивная"
+    ],
+    "queries": [
+      "yoga block",
+      "yoga strap",
+      "sports bag",
+      "sports bottle"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: yoga block. Top-right: yoga strap. Bottom-left: sports bag. Bottom-right: sports bottle. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 67,
+    "ids": [
+      265,
+      266,
+      267,
+      268
+    ],
+    "titles": [
+      "Шейкер для протеина",
+      "Полотенце спортивное",
+      "Перчатки для фитнеса",
+      "Пояс для тяжёлой атлетики"
+    ],
+    "queries": [
+      "protein shaker",
+      "sports towel",
+      "fitness gloves",
+      "weightlifting belt"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: protein shaker. Top-right: sports towel. Bottom-left: fitness gloves. Bottom-right: weightlifting belt. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 68,
+    "ids": [
+      269,
+      270,
+      271,
+      272
+    ],
+    "titles": [
+      "Наколенники спортивные",
+      "Налокотники спортивные",
+      "Бандаж для запястья",
+      "Фиксатор голеностопа"
+    ],
+    "queries": [
+      "knee pads",
+      "elbow pads",
+      "wrist wrap",
+      "ankle support"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: knee pads. Top-right: elbow pads. Bottom-left: wrist wrap. Bottom-right: ankle support. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 69,
+    "ids": [
+      273,
+      274,
+      275,
+      276
+    ],
+    "titles": [
+      "Скакалка с утяжелителями",
+      "Балансировочная подушка",
+      "Степ-платформа",
+      "Тренировочные петли"
+    ],
+    "queries": [
+      "weighted jump rope",
+      "balance cushion",
+      "step platform",
+      "suspension trainer"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: weighted jump rope. Top-right: balance cushion. Bottom-left: step platform. Bottom-right: suspension trainer. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 70,
+    "ids": [
+      277,
+      278,
+      279,
+      280
+    ],
+    "titles": [
+      "Турник дверной",
+      "Упоры для отжиманий",
+      "Кольца гимнастические",
+      "Мяч массажный"
+    ],
+    "queries": [
+      "doorway pull-up bar",
+      "push-up bars",
+      "gymnastic rings",
+      "massage ball"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: doorway pull-up bar. Top-right: push-up bars. Bottom-left: gymnastic rings. Bottom-right: massage ball. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 71,
+    "ids": [
+      281,
+      282,
+      283,
+      284
+    ],
+    "titles": [
+      "Мяч футбольный",
+      "Мяч баскетбольный",
+      "Мяч волейбольный",
+      "Насос для мячей"
+    ],
+    "queries": [
+      "soccer ball",
+      "basketball",
+      "volleyball",
+      "ball pump"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: soccer ball. Top-right: basketball. Bottom-left: volleyball. Bottom-right: ball pump. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 72,
+    "ids": [
+      285,
+      286,
+      287,
+      288
+    ],
+    "titles": [
+      "Ракетка для бадминтона",
+      "Воланы для бадминтона",
+      "Очки для плавания",
+      "Шапочка для плавания"
+    ],
+    "queries": [
+      "badminton racket",
+      "shuttlecock",
+      "swimming goggles",
+      "swim cap"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: badminton racket. Top-right: shuttlecock. Bottom-left: swimming goggles. Bottom-right: swim cap. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 73,
+    "ids": [
+      289,
+      290,
+      291,
+      292
+    ],
+    "titles": [
+      "Доска для плавания",
+      "Ласты для плавания",
+      "Пояс для бега",
+      "Повязка спортивная"
+    ],
+    "queries": [
+      "kickboard",
+      "swim fins",
+      "running belt",
+      "sports headband"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: kickboard. Top-right: swim fins. Bottom-left: running belt. Bottom-right: sports headband. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 74,
+    "ids": [
+      293,
+      294,
+      295,
+      296
+    ],
+    "titles": [
+      "Носки для бега",
+      "Фонарь налобный",
+      "Палки для скандинавской ходьбы",
+      "Треккинговые бутылки"
+    ],
+    "queries": [
+      "running socks",
+      "headlamp",
+      "nordic walking poles",
+      "hiking bottle"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: running socks. Top-right: headlamp. Bottom-left: nordic walking poles. Bottom-right: hiking bottle. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  },
+  {
+    "index": 75,
+    "ids": [
+      297,
+      298,
+      299,
+      300
+    ],
+    "titles": [
+      "Карабин туристический",
+      "Коврик туристический",
+      "Спальный мешок компактный",
+      "Фитнес-ролик складной"
+    ],
+    "queries": [
+      "carabiner",
+      "camping mat",
+      "sleeping bag",
+      "fitness roller"
+    ],
+    "prompt": "A clean 2x2 grid of four separate e-commerce product photos on identical light gray studio backgrounds. Top-left: carabiner. Top-right: camping mat. Bottom-left: sleeping bag. Bottom-right: fitness roller. Each product centered in its own quadrant, soft shadows, no text, no borders, no people, catalog photography"
+  }
+]
