@@ -2,6 +2,9 @@
 
 Статический демонстрационный магазин товаров из Китая: каталог, поиск, корзина, расчёт доставки, оформление заказа, личный кабинет и служебная панель. Проект сделан как учебная практика и не требует серверной части: все данные и заказы хранятся в браузере.
 
+- Сайт: https://dyagilev0405-hub.github.io/chinabuy-site/
+- Резервная копия: https://chinabuy.infinityfree.io
+
 ![Главная страница ChinaBuy](docs/screenshot-desktop.jpg)
 
 <p>
@@ -56,7 +59,7 @@ chinabuy-site/
 │   │   ├── data.js         # категории, товары, пользователи
 │   │   └── app.js          # SPA-логика и роутер
 │   └── img/
-│       ├── favicon.svg
+│       ├── logo.jpeg
 │       ├── body-bg-dark.webp
 │       ├── body-bg-light.webp
 │       ├── hero-*.svg      # иллюстрации для слайдера
@@ -66,9 +69,17 @@ chinabuy-site/
 │   └── generate-images.py  # генерация обложек и фона
 ├── .htaccess               # сжатие и кэширование для Apache
 ├── .gitignore
-├── robots.txt
+├── robots.txt              # правила обхода для поисковых роботов
+├── sitemap.xml             # карта сайта для поисковых систем
+├── ТЗ.docx                 # техническое задание (исходный документ)
+├── ТЗ.md                   # техническое задание, текст для чтения на GitHub
 └── README.md
 ```
+
+## Техническое задание
+
+- [ТЗ.md](ТЗ.md) — текст задания, открывается прямо в браузере.
+- [ТЗ.docx](ТЗ.docx) — исходный документ Word.
 
 ## Запуск через OSPanel
 
@@ -92,9 +103,13 @@ python -m http.server 8000
 
 ## Публикация на GitHub Pages
 
-Сайт уже опубликован: https://dyagilev0405-hub.github.io/chinabuy-site/
+Сайт опубликован на GitHub Pages: https://dyagilev0405-hub.github.io/chinabuy-site/
+
+Резервная копия на бесплатном хостинге: https://chinabuy.infinityfree.io
 
 Репозиторий: https://github.com/dyagilev0405-hub/chinabuy-site
+
+Основной адрес — GitHub Pages; в `robots.txt` и `sitemap.xml` указан именно он. Копия на InfinityFree открывается медленнее и показывает антибот-проверку JavaScript, поэтому как основной адрес для поисковых систем она не используется.
 
 Pages настроен на публикацию из ветки `main`, папка `/ (root)`. После каждого push в `main` сайт пересобирается автоматически.
 
@@ -128,7 +143,7 @@ Pages настроен на публикацию из ветки `main`, пап�
 - добавлены `favicon.svg`, `theme-color`, Open Graph и описание страницы;
 - удалены внешние зависимости от `loremflickr.com` и Unsplash: сайт работает офлайн;
 - исправлены контраст в тёмной теме, мобильная шапка и открытие карточек в новой вкладке;
-- добавлены `.htaccess` (gzip и кэш), `robots.txt` и `.gitignore`.
+- добавлены `.htaccess` (gzip и кэш), `robots.txt`, `sitemap.xml` и `.gitignore`.
 
 ## Фотографии товаров
 
