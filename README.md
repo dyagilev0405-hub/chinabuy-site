@@ -4,6 +4,7 @@
 
 - Сайт: https://dyagilev0405-hub.github.io/chinabuy-site/
 - Резервная копия: https://chinabuy.infinityfree.io
+- Техническое задание: [ТЗ.md](ТЗ.md)
 
 ![Главная страница ChinaBuy](docs/screenshot-desktop.jpg)
 
