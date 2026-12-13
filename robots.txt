@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://dyagilev0405-hub.github.io/chinabuy-site/sitemap.xml
