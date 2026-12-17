@@ -215,9 +215,13 @@
     var user = readSession();
     var slot = document.getElementById("header-profile");
     if (slot) {
-      slot.innerHTML = user
+      var next = user
         ? '<a class="icon-link profile-link" href="#/profile" aria-label="Профиль"><span class="profile-icon" aria-hidden="true">♙</span><span>Профиль</span></a>'
         : '<button class="icon-link auth-open" type="button"><span class="profile-icon" aria-hidden="true">♙</span><span>Войти</span></button>';
+      if (slot.getAttribute("data-sig") !== (user ? "profile" : "guest") || !slot.firstChild) {
+        slot.innerHTML = next;
+        slot.setAttribute("data-sig", user ? "profile" : "guest");
+      }
     }
     updateCounter();
   }
